@@ -1,45 +1,49 @@
 # Yuvraj Singh
 
-**Software Engineer · Full-stack & AI/ML**  
-Uttarakhand, India · SDE at Innovativus · B.Tech CSE, VIT
+**Software Development Engineer at Innovativus Technologies**  
+Rishikesh, Uttarakhand, India
 
-[GitHub portfolio](https://github.com/yuvrajnode) · [LinkedIn](https://www.linkedin.com/in/yuvrajnode) · [Email](mailto:yuvrajsingh9027249999@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/yuvrajnode/) · [GitHub](https://github.com/yuvrajnode) · [Email](mailto:yuvrajsingh9027249999@gmail.com)
 
-## Engineering focus
+## Engineering experience
 
-I build LLM agents, retrieval systems and real-time web applications using Python, TypeScript, React and Next.js. My work also includes voice AI and Solana/Ethereum integrations.
+**Innovativus Technologies, Delhi**  
+Software Development Engineer since July 2026, after a March–June 2026 internship.
 
-## Selected public work
+- Built a Twilio assistant that cut average call handling time by **55%**. It handles inbound and outbound calls and turns spoken questions into spoken answers in real time.
+- Led work on voice conversations grounded in a knowledge base using retrieval-augmented generation (RAG). Integrated F5-TTS and Supertonic for speech synthesis.
+- During my internship, I automated reporting across **7+ vendor sources** with Python and LLM summaries, reducing manual work by **40%**. I also halved release time with Docker and GitHub Actions.
 
-| Project | Engineering focus | Stack |
-| --- | --- | --- |
-| [Autonomous AI Coding Agent](https://github.com/yuvrajnode/Autonomous-AI-Coding-Agent) | Plan–act–observe execution, tools, persistent memory, RAG, tracing and evaluations | Python, LangGraph, FastAPI, pgvector |
-| [LLM Fine-Tuning & Evaluation](https://github.com/yuvrajnode/LLM-Fine-Tuning-Evaluation-Pipeline) | LoRA SFT, DPO/IPO and automated checkpoint comparisons | PyTorch, Transformers, PEFT, TRL |
-| [Nexus Market-Data Terminal](https://github.com/yuvrajnode/exchange) | Live order book, candlestick charts and multiplexed streams | Next.js, TypeScript, WebSockets |
-| [Doodle Space](https://github.com/yuvrajnode/doodle-space) | Shared drawing rooms and collaborative canvas interactions | Next.js, Turborepo, Prisma, WebSockets |
-| [CourseHub](https://github.com/yuvrajnode/CourseHub) | User/admin authentication, course management and purchase records | React, Express, MongoDB, JWT |
-| [Multi-Chain Wallet](https://github.com/yuvrajnode/web-based-wallet) | BIP39 seed phrases and Ethereum/Solana address derivation | React, ethers.js, Solana Web3.js |
+**Independent web development**  
+I’ve built sites for five clients, including a storefront with inventory and order management for [Luxi Paris](https://luxiparis.com/) and a publishing dashboard for [April Marie](https://itsaprilmarie.com/).
 
-## Open-source contributions
+## Code samples
 
-Eight merged pull requests in widely used open-source projects:
+### [AI Coding Agent](https://github.com/yuvrajnode/Autonomous-AI-Coding-Agent)
 
-| Project | Merged work |
+How can a developer check what an agent actually did? I built a Python and LangGraph agent with 14 tools, a FastAPI interface and a trace of each step. The [retriever](https://github.com/yuvrajnode/Autonomous-AI-Coding-Agent/blob/main/agent/rag/retriever.py) combines pgvector similarity with PostgreSQL full-text search. The [graders](https://github.com/yuvrajnode/Autonomous-AI-Coding-Agent/blob/main/evals/graders.py) check the workspace against claims in the final answer. The repository includes a scripted offline demo.
+
+### [Nexus](https://github.com/yuvrajnode/exchange) · [Live demo](https://exchange-ruby-iota.vercel.app/)
+
+What happens to the order book when a connection drops or the user switches markets? The TypeScript client shares subscriptions, reconnects with backoff and [tests how messages reach each listener](https://github.com/yuvrajnode/exchange/blob/main/test/SignalingManager.test.ts). A [fresh REST snapshot every 20 seconds](https://github.com/yuvrajnode/exchange/blob/main/app/utils/useOrderBook.ts) limits drift between updates. Market data is live and orders are simulated.
+
+### [LLM Fine-Tuning and Evaluation](https://github.com/yuvrajnode/LLM-Fine-Tuning-Evaluation-Pipeline)
+
+Which checkpoint should a developer use? I built a LoRA fine-tuning pipeline with optional DPO or IPO preference optimization. The [evaluation harness](https://github.com/yuvrajnode/LLM-Fine-Tuning-Evaluation-Pipeline/blob/main/llmft/eval/harness.py) compares each checkpoint with the base model on the same prompts and decoding settings. A dashboard shows metric changes and individual answers.
+
+## Open source
+
+**10 accepted fixes across five projects** — eight merged pull requests and two patches committed by FreeBSD maintainers.
+
+| Project | What I fixed |
 | --- | --- |
-| [Hugging Face Transformers](https://github.com/huggingface/transformers) | [#47509](https://github.com/huggingface/transformers/pull/47509) Phi-4 Multimodal vision embedding init · [#47558](https://github.com/huggingface/transformers/pull/47558) Pix2Struct attention sizing |
-| [Supabase](https://github.com/supabase/supabase) | [#51385](https://github.com/supabase/supabase/pull/51385) Studio: default cron HTTP timeout when `timeout_milliseconds` is omitted |
-| [Fish Speech](https://github.com/fishaudio/fish-speech) | [#1317](https://github.com/fishaudio/fish-speech/pull/1317), [#1318](https://github.com/fishaudio/fish-speech/pull/1318), [#1319](https://github.com/fishaudio/fish-speech/pull/1319) File listing, audio loading and API-client validation fixes |
-| [SafeDep vet](https://github.com/safedep/vet) | [#757](https://github.com/safedep/vet/pull/757) GitHub org scan error propagation · [#760](https://github.com/safedep/vet/pull/760) npm registry hostname matching |
+| Hugging Face Transformers | Weight initialization for [Pix2Struct](https://github.com/huggingface/transformers/pull/47558) and [Phi-4 Multimodal](https://github.com/huggingface/transformers/pull/47509) |
+| Supabase Studio | [Cron jobs with no explicit HTTP timeout](https://github.com/supabase/supabase/pull/51385) failed validation on save |
+| FreeBSD | A [callback crash](https://github.com/freebsd/freebsd-src/commit/fc3e8434a61f372b4d6ec6bd8910ac8cd54b9b37) and [argument validation](https://github.com/freebsd/freebsd-src/commit/1c2263b683977ebab3d9a6448268ad810ceeec70) in libusb |
+| Fish Speech | [Audio loading](https://github.com/fishaudio/fish-speech/pull/1318), [reference validation](https://github.com/fishaudio/fish-speech/pull/1319) and [recursive file listing](https://github.com/fishaudio/fish-speech/pull/1317) |
+| SafeDep vet | [Scan error handling](https://github.com/safedep/vet/pull/757) and [npm registry matching](https://github.com/safedep/vet/pull/760) |
 
-Further pull requests are in review at Supabase and n8n. [All pull requests](https://github.com/search?q=is%3Apr+author%3Ayuvrajnode&type=pullrequests&s=updated&o=desc)
+## Education
 
-## Technical skills
-
-- **Languages:** Python, TypeScript, JavaScript; working knowledge of Go, C, Swift and Kotlin.
-- **Frontend:** React, Next.js, Tailwind CSS, Canvas API.
-- **Backend and data:** Node.js, Express, FastAPI, PostgreSQL, pgvector, Prisma, MongoDB.
-- **AI/ML:** LLM tool use, RAG, LangGraph, model evaluation, PyTorch, Hugging Face, LoRA/PEFT and preference optimization.
-- **Web3:** Solana, Ethereum, Token-2022, wallet adapters, wagmi, viem and Jupiter.
-- **Development:** Git, Docker, GitHub Actions, pytest and automated checks.
-
-This repository provides a concise recruiter overview. A downloadable PDF resume is not currently included; please contact me for a current copy.
+**Vellore Institute of Technology, Bhopal**  
+B.Tech in Computer Science and Engineering, 2026. CGPA 8.42/10.
